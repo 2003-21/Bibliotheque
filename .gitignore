@@ -1,0 +1,88 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Node.js/Express/Backend
+library_api/node_modules/
+library_api/.env
+library_api/.env.*
+library_api/Procfile
+library_api/*.log
+library_api/import_robust.js
+library_api/*.ps1
+library_api/*.sh
+library_api/*.sql
+library_api/utputFormat
+
+# Guides et scripts générés
+EXACT_COMMANDS.md
+CHECKLIST_7_STEPS.md
+DEPLOYMENT_FINAL_GUIDE.md
+PROJECT_COMPLETE.md
+QUICK_REFERENCE.txt
+RAILWAY_SETUP_SUMMARY.md
+verify_config.ps1
+push_to_github.ps1
+start_dev_server.ps1
+
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+# Environment variables - NEVER commit!
+.env
+.env.local
+.env.*.local
+
+# Node.js / Backend
+library_api/node_modules/
+library_api/npm-debug.log
+library_api/yarn-error.log
+library_api/.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Uploads
+library_api/uploads/
